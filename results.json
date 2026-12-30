@@ -1,0 +1,16 @@
+{
+  "books": 100000,
+  "distinct_titles": 100000,
+  "build_ms": 586.2,
+  "hit_queries": 600,
+  "miss_queries": 200,
+  "prefix_hit_median_us": 5.7,
+  "prefix_hit_p95_us": 15.8,
+  "linear_hit_median_us": 29.1,
+  "hit_speedup": 5.1,
+  "prefix_miss_median_us": 2.5,
+  "linear_miss_median_us": 5580.8,
+  "miss_speedup": 2232.3,
+  "linear_worst_us": 6958.8,
+  "exact_median_us": 6.4
+}
